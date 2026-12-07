@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="umJmOQEhKzLL-BAJ355w2UsKvVEGhh4gkIUtebwaFUM" />
+  <title>PrePPSE | 工厂生产计划与排程软件 | Presoft</title>
+  <meta name="description"
+    content="PrePPSE 是 Presoft 的工厂生产计划与排程软件，连接工单计划、库存检查、机台排程、车间追踪、品检与工单成本核算。" />
+  <meta name="author" content="Presoft" />
+  <meta name="publisher" content="Presoft" />
+  <link rel="author" href="https://www.presoft.com.my" />
+  <link rel="canonical" href="https://preppse-mfc.presoft.my/zh/" />
+  <link rel="alternate" hreflang="en" href="https://preppse-mfc.presoft.my/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://preppse-mfc.presoft.my/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://preppse-mfc.presoft.my/" />
+  <meta property="og:site_name" content="Presoft" />
+  <meta property="og:type" content="website" />
+  <meta property="article:published_time" content="2026-10-30" />
+  <meta property="article:modified_time" content="2026-11-11" />
+  <meta property="og:title" content="PrePPSE | 工厂生产计划与排程软件" />
+  <meta property="og:description"
+    content="从销售订单到成品入库，在一个系统中完成工单计划、排程、追踪与成本核算。" />
+  <meta property="og:image" content="https://preppse-mfc.presoft.my/images/preppse-factory-hero.webp" />
+  <meta property="og:image:width" content="1908" />
+  <meta property="og:image:height" content="1044" />
+  <meta property="og:image:alt" content="工厂现场的 PrePPSE 生产计划界面" />
+  <meta property="og:locale" content="zh_MY" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:url" content="https://preppse-mfc.presoft.my/zh/" />
+  <link rel="icon" type="image/svg+xml" href="../images/preppse-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css?v=20261111f" />
+  <!-- Keep the original launch date in WebPage.datePublished, article:published_time, and the hero’s Published time element in sync.
+       After a significant update, sync WebPage.dateModified, article:modified_time, the hero and footer time elements, and this URL’s lastmod in sitemap.xml. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.presoft.com.my/#organization",
+      "name": "Presoft",
+      "url": "https://www.presoft.com.my",
+      "logo": "https://preppse-mfc.presoft.my/images/presoft-logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+60-16-219-3199",
+        "contactType": "sales",
+        "availableLanguage": [
+          "English",
+          "Chinese"
+        ]
+      },
+      "sameAs": [
+        "https://www.facebook.com/PresoftMSdnBhd/",
+        "https://www.linkedin.com/company/presoft-m-sdn-bhd"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://preppse-mfc.presoft.my/#website",
+      "name": "PrePPSE",
+      "url": "https://preppse-mfc.presoft.my/",
+      "inLanguage": [
+        "en",
+        "zh-Hans"
+      ],
+      "publisher": {
+        "@id": "https://www.presoft.com.my/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://preppse-mfc.presoft.my/#product",
+      "name": "PrePPSE",
+      "alternateName": [
+        "Presoft Production Planning & Scheduling Engine",
+        "Presoft 生产计划与排程引擎"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "description": "PrePPSE 是 Presoft 的工厂生产计划与排程软件，连接工单计划、库存检查、机台排程、车间追踪、品检与工单成本核算。",
+      "url": "https://preppse-mfc.presoft.my/",
+      "publisher": {
+        "@id": "https://www.presoft.com.my/#organization"
+      },
+      "mainEntityOfPage": [
+        {
+          "@id": "https://preppse-mfc.presoft.my/#webpage"
+        },
+        {
+          "@id": "https://preppse-mfc.presoft.my/zh/#webpage"
+        }
+      ],
+      "image": "https://preppse-mfc.presoft.my/images/preppse-factory-hero.webp",
+      "author": {
+        "@id": "https://www.presoft.com.my/#organization"
+      },
+      "creator": {
+        "@id": "https://www.presoft.com.my/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://preppse-mfc.presoft.my/zh/#webpage",
+      "url": "https://preppse-mfc.presoft.my/zh/",
+      "name": "PrePPSE | 工厂生产计划与排程软件 | Presoft",
+      "description": "了解 PrePPSE 的生产计划、物料检查、机台排程、车间追踪、品检与工单成本核算。",
+      "inLanguage": "zh",
+      "isPartOf": {
+        "@id": "https://preppse-mfc.presoft.my/#website"
+      },
+      "mainEntity": {
+        "@id": "https://preppse-mfc.presoft.my/#product"
+      },
+      "publisher": {
+        "@id": "https://www.presoft.com.my/#organization"
+      },
+      "about": {
+        "@id": "https://preppse-mfc.presoft.my/#product"
+      },
+      "author": {
+        "@id": "https://www.presoft.com.my/#organization"
+      },
+      "datePublished": "2026-10-30",
+      "dateModified": "2026-11-11",
+      "hasPart": {
+        "@id": "https://preppse-mfc.presoft.my/zh/#faq"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://preppse-mfc.presoft.my/zh/#faq",
+      "url": "https://preppse-mfc.presoft.my/zh/#questions",
+      "inLanguage": "zh",
+      "isPartOf": {
+        "@id": "https://preppse-mfc.presoft.my/zh/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "PrePPSE 是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PrePPSE 是 Presoft 的制造业软件，串联生产计划、物料检查、机台排程、车间进度追踪、品检和工单成本核算。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PrePPSE 适合哪些企业？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PrePPSE 适合需要管理生产计划和工单，并掌握机台运行情况及生产成本的制造企业。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "生产计划和生产排程有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "生产计划确定生产什么、生产多少，以及需要哪些物料。生产排程把任务分配到具体机台和时段。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PrePPSE 如何帮助工厂安排生产？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PrePPSE 根据销售订单和预测生成工单、检查物料并预订机台时段。计划人员可在开工前查看各机台负荷。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "工厂如何在开工前确认物料是否齐备？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PrePPSE 按工单用料需求核对库存，缺料时发起采购申请。计划人员可在向车间下发工单前查看缺料情况。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PrePPSE 如何追踪工单进度？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PrePPSE 根据车间报工记录，在生产过程中显示工单进度、机台状态和产量。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "操作员可以在 PrePPSE 中记录停机和报废吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。操作员在车间报工时记录产量、报废和停机，供团队查看每份工单的实际生产情况。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PrePPSE 可以与现有的会计或 ERP 系统集成吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "请向 Presoft 说明现有的会计或 ERP 软件及业务流程，确认支持的系统与可用的集成方案。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PrePPSE 如何计算实际生产成本？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PrePPSE 根据记录的运行机时和物料用量计算每份工单的实际成本，供团队与原先的估算对照。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "购买前可以试用 PrePPSE 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以向 Presoft 申请试用或演示，并确认试用资格、可用功能及实施要求。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">跳至主要内容</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="返回页面顶部">
+        <img src="../images/presoft-logo.png" alt="Presoft — 创新无界" width="600" height="187" />
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#problems">痛点</a>
+        <a href="#how">运作流程</a>
+        <a href="#features">功能</a>
+        <a href="#questions">常见问题</a>
+        <a href="#contact">联系我们</a>
+        <a class="btn btn-ghost btn-sm mobile-login" href="login.html">登录</a>
+        <a class="btn btn-primary btn-sm wa-link mobile-contact" href="https://wa.me/60162193199?text=Hi%20Presoft!%20I%20am%20interested%20to%20know%20more%20about%20your%20product%20PrePPSE.%20Kindly%20assist%20me%20with%20more%20details.%20Thank%20you!%20%E6%82%A8%E5%A5%BD%EF%BC%8CPresoft%EF%BC%81%E6%88%91%E5%AF%B9%E8%B4%B5%E5%85%AC%E5%8F%B8%E7%9A%84%E4%BA%A7%E5%93%81%20PrePPSE%20%E5%BE%88%E6%84%9F%E5%85%B4%E8%B6%A3%EF%BC%8C%E5%B8%8C%E6%9C%9B%E8%83%BD%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A%E8%AF%A6%E6%83%85%E3%80%82%E8%B0%A2%E8%B0%A2%EF%BC%81" target="_blank" rel="noopener">立即联系我们</a>
+      </nav>
+      <div class="header-actions">
+        <button class="menu-toggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="切换主导航"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg></button>
+        <nav class="lang-toggle" aria-label="语言">
+          <a class="lang-opt" href="/" lang="en" hreflang="en">EN</a>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <a class="lang-opt active" href="/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a>
+        </nav>
+        <a class="btn btn-ghost btn-sm btn-login" href="login.html">登录</a>
+        <a class="btn btn-primary btn-sm wa-link" href="https://wa.me/60162193199?text=Hi%20Presoft!%20I%20am%20interested%20to%20know%20more%20about%20your%20product%20PrePPSE.%20Kindly%20assist%20me%20with%20more%20details.%20Thank%20you!%20%E6%82%A8%E5%A5%BD%EF%BC%8CPresoft%EF%BC%81%E6%88%91%E5%AF%B9%E8%B4%B5%E5%85%AC%E5%8F%B8%E7%9A%84%E4%BA%A7%E5%93%81%20PrePPSE%20%E5%BE%88%E6%84%9F%E5%85%B4%E8%B6%A3%EF%BC%8C%E5%B8%8C%E6%9C%9B%E8%83%BD%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A%E8%AF%A6%E6%83%85%E3%80%82%E8%B0%A2%E8%B0%A2%EF%BC%81" target="_blank" rel="noopener">立即联系我们</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="kicker">
+            <img src="../images/preppse-mark.svg" alt="PrePPSE 标志" width="20" height="20" />
+            <b>PrePPSE</b>
+            <span class="kicker-sub">生产计划与排程引擎</span>
+          </span>
+          <header>
+            <h1>
+              <span>生产计划与排程</span><br />
+              <span class="hl">专为工厂打造</span>
+            </h1>
+          </header>
+          <p class="lead">PrePPSE 帮助工厂在同一套系统中管理工单、检查物料库存、安排机台时段、追踪车间进度、记录品检结果并核算实际生产成本。</p>
+
+          <div class="swap">
+            <div class="swap-old">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <path d="M14 2v6h6M9 13l6 6M15 13l-6 6" />
+              </svg>
+              <span>纸张、Excel 与凭感觉</span>
+            </div>
+            <svg class="swap-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 6l6 6-6 6M12 6l6 6-6 6" />
+            </svg>
+            <div class="swap-new">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M7.5 12.5l3 3 6-6.5" />
+              </svg>
+              <span>实时、自动、准确</span>
+            </div>
+          </div>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary hero-trial" href="https://form.presoft.my/" target="_blank" rel="noopener"
+             >免费试用1个月</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-photo">
+            <img src="../images/preppse-factory-hero.webp"
+              alt="工厂现场显示 PrePPSE 车间平面图的显示器、操作员终端与平板电脑" width="1908"
+              height="1044" srcset="../images/preppse-factory-hero-640.webp 640w, ../images/preppse-factory-hero-960.webp 960w, ../images/preppse-factory-hero.webp 1908w"
+              sizes="(max-width: 900px) calc(100vw - 32px), (max-width: 1212px) 52vw, 610px" fetchpriority="high" />
+          </figure>
+          <div class="chip chip-a"><i class="dot dot-green"></i><span>库存检查通过</span></div>
+          <div class="chip chip-b"><i class="dot dot-orange"></i><span>WO-0042 · 运行中</span>
+          </div>
+          <div class="chip chip-c"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="17" rx="2" />
+              <path d="M3 9h18M8 2v4M16 2v4" />
+            </svg><span>机台时段已预订</span></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="value-bar">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="4" />
+            </svg><span>准确</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+            </svg><span>快速</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg><span>透明可视</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true">
+              <ellipse cx="12" cy="6" rx="8" ry="3" />
+              <path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" />
+            </svg><span>成本控制</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ VIDEO ============ -->
+    <section class="section video" id="video">
+      <div class="container narrow">
+        <p class="eyebrow">产品演示</p>
+        <h2>看 PrePPSE 实际运作</h2>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/T0F0WtUjbxQ?rel=0" title="PrePPSE 产品演示视频"
+            loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="demo-context">
+          <div class="demo-copy">
+            <h3>从计划到生产</h3>
+            <p>了解从工单与物料检查，到机台排程、车间记录与品检的生产流程，并查看实际运行机时、用量与工单预估成本。</p>
+          </div>
+          <div class="demo-links">
+            <a href="#how">了解运作流程 <span aria-hidden='true'>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PAIN POINTS ============ -->
+    <section class="section pains" id="problems">
+      <div class="container">
+        <p class="eyebrow">听起来熟悉吗？</p>
+        <h2>工厂每天都在为这些问题买单</h2>
+        <div class="pain-grid">
+          <article class="pain-card reveal">
+            <div class="pain-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <path d="M14 2v6h6M8 13h8M8 17h5" />
+              </svg></div>
+            <h3>工单靠纸和 Excel</h3>
+            <p>版本混乱，改一次要通知所有人。</p>
+          </article>
+          <article class="pain-card reveal">
+            <div class="pain-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 8l-9-5-9 5v8l9 5 9-5z" />
+                <path d="M12 12v9M3 8l9 4 9-4" />
+                <path d="M17 3l4 4" />
+              </svg></div>
+            <h3>开工后才发现缺料</h3>
+            <p>机台已排好，物料却不够。</p>
+          </article>
+          <article class="pain-card reveal">
+            <div class="pain-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="13" rx="2" />
+                <path d="M8 21h8M12 17v4M9 9l6 4M15 9l-6 4" />
+              </svg></div>
+            <h3>看不到车间现场</h3>
+            <p>哪台机在跑、哪台停了，只能打电话问。</p>
+          </article>
+          <article class="pain-card reveal">
+            <div class="pain-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01" />
+              </svg></div>
+            <h3>每份工单的真实成本不明</h3>
+            <p>报价靠估算，利润在哪里流失看不见。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section how" id="how">
+      <div class="container">
+        <p class="eyebrow">运作流程</p>
+        <h2>从销售订单到成品，一条流程走到底</h2>
+        <p class="product-summary">开工前计划工单、检查物料并预订机台时段；生产中追踪车间进度，随后查看品检结果与工单实际成本。</p>
+
+        <ol class="flow">
+          <li class="flow-step reveal">
+            <span class="flow-num">1</span>
+            <div class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+                <rect x="9" y="3" width="6" height="4" rx="1" />
+                <path d="M9 14l2 2 4-4" />
+              </svg></div>
+            <h3>计划</h3>
+            <p>销售订单与预测生成工单；AI 自动分配物料清单（BOM）与工艺路线。</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="flow-num">2</span>
+            <div class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 8l-9-5-9 5v8l9 5 9-5z" />
+                <path d="M3 8l9 4 9-4M12 12v9" />
+              </svg></div>
+            <h3>检查与排程</h3>
+            <p>自动检查库存，缺料即开采购申请（PR）；预订机台时段。</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="flow-num">3</span>
+            <div class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg></div>
+            <h3>审批与备料</h3>
+            <p>经理审批后锁定库存，仓库生成拣货单并发料。</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="flow-num">4</span>
+            <div class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M10 8l6 4-6 4z" />
+              </svg></div>
+            <h3>车间生产</h3>
+            <p>操作员点 START / FINISH，实时记录产量、报废与停机。</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="flow-num">5</span>
+            <div class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 11l3 3L22 4" />
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+              </svg></div>
+            <h3>品检与核算</h3>
+            <p>品检判定良品/不良；自动开返工单，计算实际成本。</p>
+          </li>
+          <li class="flow-step reveal">
+            <span class="flow-num">6</span>
+            <div class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z" />
+                <path d="M9 21v-8h6v8" />
+              </svg></div>
+            <h3>成品入库</h3>
+            <p>生成成品转移单（FGTN）与报告，交货入库。</p>
+          </li>
+        </ol>
+
+      </div>
+
+      <div class="graph-card reveal">
+        <div class="graph-head">
+          <h3 id="shop-floor-title">车间进度可视度</h3>
+        </div>
+        <div class="shop-floor-preview">
+        <img class="shop-floor-image" src="../images/shop-floor-visibility.webp"
+          alt="PrePPSE 车间管理界面，显示实时生产概览、机台状态、工单进度及工单管理"
+          width="1656" height="950" loading="lazy" decoding="async"
+          srcset="../images/shop-floor-visibility-768.webp 768w, ../images/shop-floor-visibility-1200.webp 1200w, ../images/shop-floor-visibility.webp 1656w"
+          sizes="(max-width: 1212px) calc(100vw - 32px), 1180px" />
+          <a class="shop-floor-enlarge" href="../images/shop-floor-visibility.webp" data-image="../images/shop-floor-visibility.webp"
+            aria-haspopup="dialog" aria-labelledby="shop-floor-title shop-floor-enlarge-label">
+            <span class="shop-floor-enlarge-label" id="shop-floor-enlarge-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5" /></svg><span>点击放大</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section features" id="features">
+      <div class="container">
+        <p class="eyebrow">功能</p>
+        <h2>管好工厂所需的一切</h2>
+
+        <div class="feat-grid">
+
+          <!-- 1. Work order planning -->
+          <article class="feat reveal">
+            <a class="feat-link" href="../images/feature1.webp" aria-haspopup="dialog" aria-labelledby="feature-title-1">
+              <div class="feat-preview">
+                <img src="../images/feature1-thumb.webp" alt="智能工单计划界面" width="720" height="480" loading="lazy" />
+                <span class="feat-expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5" /></svg></span>
+              </div>
+            <h3 id="feature-title-1">智能工单计划</h3>
+            <p>AI 从相似产品带出 BOM 与路线，几分钟完成计划。</p>
+            </a>
+          </article>
+
+          <!-- 2. Stock check & PR -->
+          <article class="feat reveal">
+            <a class="feat-link" href="../images/feature2.webp" aria-haspopup="dialog" aria-labelledby="feature-title-2">
+              <div class="feat-preview">
+                <img src="../images/feature2-thumb.webp" alt="自动库存检查与采购申请界面" width="720" height="480" loading="lazy" />
+                <span class="feat-expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5" /></svg></span>
+              </div>
+            <h3 id="feature-title-2">自动库存检查与采购申请</h3>
+            <p>缺料在开工前就被发现，自动开出采购申请。</p>
+            </a>
+          </article>
+
+          <!-- 3. Machine scheduling -->
+          <article class="feat reveal">
+            <a class="feat-link" href="../images/feature3.webp" aria-haspopup="dialog" aria-labelledby="feature-title-3">
+              <div class="feat-preview">
+                <img src="../images/feature3-thumb.webp" alt="机台排程界面" width="720" height="480" loading="lazy" />
+                <span class="feat-expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5" /></svg></span>
+              </div>
+            <h3 id="feature-title-3">机台排程</h3>
+            <p>自动预订机台时段，一眼看清每台机的负荷。</p>
+            </a>
+          </article>
+
+          <!-- 4. Live shop floor -->
+          <article class="feat reveal">
+            <a class="feat-link" href="../images/feature4.webp" aria-haspopup="dialog" aria-labelledby="feature-title-4">
+              <div class="feat-preview">
+                <img src="../images/feature4-thumb.webp" alt="实时车间追踪界面" width="720" height="480" loading="lazy" />
+                <span class="feat-expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5" /></svg></span>
+              </div>
+            <h3 id="feature-title-4">实时车间追踪</h3>
+            <p>谁在做、做了多少、停机原因，实时显示。</p>
+            </a>
+          </article>
+
+          <!-- 5. Quality & rework -->
+          <article class="feat reveal">
+            <a class="feat-link" href="../images/feature5.webp" aria-haspopup="dialog" aria-labelledby="feature-title-6">
+              <div class="feat-preview">
+                <img src="../images/feature5-thumb.webp" alt="品检与返工界面" width="720" height="480" loading="lazy" />
+                <span class="feat-expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5" /></svg></span>
+              </div>
+            <h3 id="feature-title-6">品检与返工</h3>
+            <p>不良品自动生成返工单，并按可重用次数控管。</p>
+            </a>
+          </article>
+
+          <!-- 6. Actual cost -->
+          <article class="feat reveal">
+            <a class="feat-link" href="../images/feature6.webp" aria-haspopup="dialog" aria-labelledby="feature-title-5">
+              <div class="feat-preview">
+                <img src="../images/feature6-thumb.webp" alt="工单实际成本界面" width="720" height="480" loading="lazy" />
+                <span class="feat-expand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5" /></svg></span>
+              </div>
+            <h3 id="feature-title-5">每份工单的实际成本</h3>
+            <p>按真实机时与用量计算，对比预估一目了然。</p>
+            </a>
+          </article>
+
+        </div>
+
+        <!-- Ask PrePPSE band -->
+        <div class="ai-band reveal">
+          <div class="ai-copy">
+            <span class="pill pill-green">AI</span>
+            <h3><span>问 PrePPSE</span> — <span>您的 AI 生产助理</span></h3>
+            <p>用日常语言询问实时生产数据。它只看您角色可见的数据，任何修改都要您先确认。</p>
+          </div>
+          <div class="chat">
+            <div class="msg me">哪些工单缺料？</div>
+            <div class="msg bot">
+              <span class="lookups"><i>work_orders</i><i>stock</i></span>
+              <span>WO-0042 缺 Resin PP-7 共 45 kg。要我开采购申请吗？</span>
+              <div class="confirm-card">
+                <span>新建采购申请 · Resin PP-7 · 45 kg</span>
+                <b>确认</b>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ROLES ============ -->
+    <section class="section roles">
+      <div class="container">
+        <p class="eyebrow">适用对象</p>
+        <h2>一个系统，每个岗位</h2>
+        <ul class="role-grid">
+          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="17" rx="2" />
+              <path d="M3 9h18M8 2v4M16 2v4" />
+            </svg><b>计划员</b><span>建工单、排机台</span></li>
+          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg><b>生产经理</b><span>审批与看全局</span></li>
+          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 8l-9-5-9 5v8l9 5 9-5z" />
+              <path d="M3 8l9 4 9-4M12 12v9" />
+            </svg><b>仓管员</b><span>拣货与发料</span></li>
+          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="7" r="4" />
+              <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
+            </svg><b>操作员</b><span>START / FINISH</span></li>
+          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" />
+            </svg><b>主管</b><span>处理呼叫与审核</span></li>
+          <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg><b>品管</b><span>判定良品与不良</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section comparison" id="comparison" aria-labelledby="comparison-title">
+      <div class="container">
+        <h2 id="comparison-title">Excel 与 PrePPSE 的生产管理流程对比</h2>
+        <table class="comparison-table" role="table" aria-labelledby="comparison-title">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">生产环节</th>
+              <th scope="col" role="columnheader">
+                <span class="comparison-column">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 9h18M3 14h18M10 9v11" /></svg>
+                  常见 Excel 流程
+                </span>
+              </th>
+              <th scope="col" role="columnheader">
+                <span class="comparison-column">
+                  <img src="../images/preppse-mark.svg" alt="PrePPSE 标志" width="24" height="24" />
+                  PrePPSE
+                </span>
+              </th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader">工单计划</th>
+              <td role="cell">
+                <span class="comparison-cell-label" aria-hidden="true">常见 Excel 流程</span>
+                在电子表格中维护工单。
+              </td>
+              <td role="cell">
+                <span class="comparison-cell-label" aria-hidden="true">PrePPSE</span>
+                <div class="comparison-benefit">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="4" width="14" height="17" rx="2" /><rect x="9" y="2" width="6" height="4" rx="1" /><path d="M9 11h6m-6 4h6" /></svg>
+                  <div><strong>衔接订单与工单</strong><p>根据销售订单和预测安排工单。</p></div>
+                </div>
+              </td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">物料齐备情况</th>
+              <td role="cell">
+                <span class="comparison-cell-label" aria-hidden="true">常见 Excel 流程</span>
+                手动核对库存与用料需求。
+              </td>
+              <td role="cell">
+                <span class="comparison-cell-label" aria-hidden="true">PrePPSE</span>
+                <div class="comparison-benefit">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22 3 17V7l9-5 9 5v10l-9 5ZM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5" /></svg>
+                  <div><strong>掌握库存情况</strong><p>检查库存并发起采购申请。</p></div>
+                </div>
+              </td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">机台排程</th>
+              <td role="cell">
+                <span class="comparison-cell-label" aria-hidden="true">常见 Excel 流程</span>
+                在共享排程表中管理机台时段。
+              </td>
+              <td role="cell">
+                <span class="comparison-cell-label" aria-hidden="true">PrePPSE</span>
+                <div class="comparison-benefit">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2" /></svg>
+                  <div><strong>查看机台负荷</strong><p>预订机台时段并查看机台负荷。</p></div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="comparison-takeaway">
+          <img src="../images/lucide-lightbulb.svg" alt="" aria-hidden="true" width="22" height="22" />
+          <div>
+            <h3>什么时候该考虑从电子表格转向生产管理软件？</h3>
+            <p>当工单、库存与机台排程需要频繁协调时，把这些环节串联起来可以减少手动更新。</p>
+          </div>
+          <a href="#contact">联系 Presoft</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section questions" id="questions" aria-labelledby="questions-title">
+      <div class="container questions-layout">
+        <div class="questions-intro">
+          <h2 id="questions-title">PrePPSE 常见问题</h2>
+          <p>了解生产计划、车间可视化、系统集成，以及如何开始使用 PrePPSE。</p>
+          <a class="btn btn-primary" href="#contact">联系 Presoft</a>
+        </div>
+        <div class="faq-accordion">
+          <div class="faq-item" id="faq-overview">
+            <h3>
+              <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-overview-answer" disabled>
+                <span class="faq-question">PrePPSE 是什么？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-overview-answer">
+              <div class="faq-answer-content">
+                <p>PrePPSE 是 Presoft 的制造业软件，串联生产计划、物料检查、机台排程、车间进度追踪、品检和工单成本核算。</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-suitability">
+            <h3>
+              <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-suitability-answer" disabled>
+                <span class="faq-question">PrePPSE 适合哪些企业？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-suitability-answer">
+              <div class="faq-answer-content">
+                <p>PrePPSE 适合需要管理生产计划和工单，并掌握机台运行情况及生产成本的制造企业。</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-planning-vs-scheduling">
+            <h3>
+              <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-planning-vs-scheduling-answer" disabled>
+                <span class="faq-question">生产计划和生产排程有什么区别？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-planning-vs-scheduling-answer">
+              <div class="faq-answer-content">
+                <p>生产计划确定生产什么、生产多少，以及需要哪些物料。生产排程把任务分配到具体机台和时段。</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-management">
+            <h3>
+              <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-management-answer" disabled>
+                <span class="faq-question">PrePPSE 如何帮助工厂安排生产？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-management-answer">
+              <div class="faq-answer-content">
+                <p>PrePPSE 根据销售订单和预测生成工单、检查物料并预订机台时段。计划人员可在开工前查看各机台负荷。</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-materials">
+            <h3>
+              <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-materials-answer" disabled>
+                <span class="faq-question">工厂如何在开工前确认物料是否齐备？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-materials-answer">
+              <div class="faq-answer-content">
+                <p>PrePPSE 按工单用料需求核对库存，缺料时发起采购申请。计划人员可在向车间下发工单前查看缺料情况。</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-extra" id="faq-more-questions">
+            <div class="faq-item" id="faq-progress">
+              <h3>
+                <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-progress-answer" disabled>
+                  <span class="faq-question">PrePPSE 如何追踪工单进度？</span>
+                  <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-progress-answer">
+                <div class="faq-answer-content">
+                  <p>PrePPSE 根据车间报工记录，在生产过程中显示工单进度、机台状态和产量。</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item" id="faq-downtime">
+              <h3>
+                <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-downtime-answer" disabled>
+                  <span class="faq-question">操作员可以在 PrePPSE 中记录停机和报废吗？</span>
+                  <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-downtime-answer">
+                <div class="faq-answer-content">
+                  <p>可以。操作员在车间报工时记录产量、报废和停机，供团队查看每份工单的实际生产情况。</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item" id="faq-integrations">
+              <h3>
+                <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-integrations-answer" disabled>
+                  <span class="faq-question">PrePPSE 可以与现有的会计或 ERP 系统集成吗？</span>
+                  <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-integrations-answer">
+                <div class="faq-answer-content">
+                  <p>请向 Presoft 说明现有的会计或 ERP 软件及业务流程，确认支持的系统与可用的集成方案。</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item" id="faq-costs">
+              <h3>
+                <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-costs-answer" disabled>
+                  <span class="faq-question">PrePPSE 如何计算实际生产成本？</span>
+                  <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-costs-answer">
+                <div class="faq-answer-content">
+                  <p>PrePPSE 根据记录的运行机时和物料用量计算每份工单的实际成本，供团队与原先的估算对照。</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item" id="faq-trial">
+              <h3>
+                <button class="faq-summary" type="button" aria-expanded="true" aria-controls="faq-trial-answer" disabled>
+                  <span class="faq-question">购买前可以试用 PrePPSE 吗？</span>
+                  <svg class="faq-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path class="faq-icon-vertical" d="M12 5v14" /></svg>
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-trial-answer">
+                <div class="faq-answer-content">
+                  <p>可以向 Presoft 申请试用或演示，并确认试用资格、可用功能及实施要求。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="faq-more btn btn-ghost btn-sm" type="button" aria-expanded="false" aria-controls="faq-more-questions" data-less-label="收起其余问题" hidden>
+            <span>查看所有问题</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <img class="contact-mark" src="../images/preppse-mark.svg" alt="PrePPSE 标志" width="56" height="56" />
+          <h2>准备好让工厂更聪明地运转了吗？</h2>
+          <p>通过 WhatsApp 联系我们，预约 PrePPSE 演示。</p>
+          <a class="btn btn-wa wa-link" href="https://wa.me/60162193199?text=Hi%20Presoft!%20I%20am%20interested%20to%20know%20more%20about%20your%20product%20PrePPSE.%20Kindly%20assist%20me%20with%20more%20details.%20Thank%20you!%20%E6%82%A8%E5%A5%BD%EF%BC%8CPresoft%EF%BC%81%E6%88%91%E5%AF%B9%E8%B4%B5%E5%85%AC%E5%8F%B8%E7%9A%84%E4%BA%A7%E5%93%81%20PrePPSE%20%E5%BE%88%E6%84%9F%E5%85%B4%E8%B6%A3%EF%BC%8C%E5%B8%8C%E6%9C%9B%E8%83%BD%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A%E8%AF%A6%E6%83%85%E3%80%82%E8%B0%A2%E8%B0%A2%EF%BC%81" target="_blank" rel="noopener">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="currentColor"
+                d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.7 5c2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.3-.6-.4z" />
+            </svg>
+            <span>立即联系我们</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="../images/presoft-logo.png" alt="Presoft" width="600" height="187" />
+      <p><span>PrePPSE · Presoft 生产计划与排程引擎</span><br />© <span id="year">2026</span> Presoft. <span>版权所有。</span><br />
+        PrePPSE 由 <a href="https://www.presoft.com.my" rel="author">Presoft</a> 开发和维护。<br />
+      </p>
+      <p class="company-contact"><a href="https://www.presoft.com.my">关于 Presoft</a><br /></p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp bubble -->
+  <a class="wa-float wa-link" href="https://wa.me/60162193199?text=Hi%20Presoft!%20I%20am%20interested%20to%20know%20more%20about%20your%20product%20PrePPSE.%20Kindly%20assist%20me%20with%20more%20details.%20Thank%20you!%20%E6%82%A8%E5%A5%BD%EF%BC%8CPresoft%EF%BC%81%E6%88%91%E5%AF%B9%E8%B4%B5%E5%85%AC%E5%8F%B8%E7%9A%84%E4%BA%A7%E5%93%81%20PrePPSE%20%E5%BE%88%E6%84%9F%E5%85%B4%E8%B6%A3%EF%BC%8C%E5%B8%8C%E6%9C%9B%E8%83%BD%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A%E8%AF%A6%E6%83%85%E3%80%82%E8%B0%A2%E8%B0%A2%EF%BC%81" target="_blank" rel="noopener" aria-label="通过 WhatsApp 联系我们">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="currentColor"
+        d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.7 5c2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.3-.6-.4z" />
+    </svg>
+  </a>
+
+  <dialog class="feature-viewer" id="featureViewer" aria-labelledby="featureViewerTitle">
+    <div class="feature-viewer-bar">
+      <h3 id="featureViewerTitle">图片预览</h3>
+      <button class="feature-close" type="button" aria-label="关闭图片查看器" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+    </div>
+    <div class="feature-viewer-image"></div>
+  </dialog>
+
+  <script src="../script.js?v=20261111f" defer></script>
+</body>
+
+</html>

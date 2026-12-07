@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>登录 | PrePPSE</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="../images/preppse-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css?v=20261111f" />
+  <link rel="stylesheet" href="../login.css" />
+</head>
+
+<body class="login-page">
+  <div class="container login-top">
+    <a class="login-back" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7" /></svg>
+      返回首页
+    </a>
+  </div>
+
+  <main class="login-main" id="main">
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="login-brand">
+        <img src="../images/preppse-mark.svg" alt="" width="64" height="64" />
+        <h1 id="login-title">PrePPSE</h1>
+        <p>登录您的账户</p>
+      </div>
+
+      <form onsubmit="return false" novalidate>
+        <div class="field">
+          <label for="username">用户名</label>
+          <input id="username" name="username" type="text" autocomplete="username" placeholder="请输入用户名" />
+        </div>
+        <div class="field">
+          <label for="userid">用户 ID</label>
+          <input id="userid" name="userid" type="text" inputmode="text" autocomplete="off" placeholder="请输入用户 ID" />
+        </div>
+        <div class="field">
+          <label for="password">密码</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="请输入密码" />
+        </div>
+
+        <div class="login-actions">
+          <a class="login-forgot" href="#">忘记密码？</a>
+          <button class="btn btn-primary" type="submit">登录</button>
+        </div>
+      </form>
+
+      <p class="login-foot">&copy; Presoft</p>
+    </section>
+  </main>
+</body>
+
+</html>
